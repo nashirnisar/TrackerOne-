@@ -1,0 +1,8 @@
+{
+  "name": "TrackerOne",
+  "description": "A role-based operational task assignment and event tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
